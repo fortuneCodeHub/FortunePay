@@ -1,0 +1,322 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>FortunePay — Fast P2P Crypto Exchange</title>
+<link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Sans:ital,wght@0,300;0,400;0,500;1,300&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+
+</head>
+<body>
+
+<!-- NAV -->
+<!-- <nav>
+  <div class="nav-logo">Fortune<span>Pay</span></div>
+  <ul class="nav-links">
+    <li><a href="#how">How It Works</a></li>
+    <li><a href="#rates">Rates</a></li>
+    <li><a href="#why">Why Us</a></li>
+    <li><a href="#trade" class="nav-cta">Start Trading</a></li>
+  </ul>
+</nav> -->
+<nav>
+  <div class="nav-logo">Fortune<span>Pay</span></div>
+
+  <button class="nav-toggle" id="navToggle" aria-label="Toggle menu">
+    <span></span>
+    <span></span>
+    <span></span>
+  </button>
+
+  <ul class="nav-links" id="navLinks">
+    <li><a href="#how">How It Works</a></li>
+    <li><a href="#rates">Rates</a></li>
+    <li><a href="#why">Why Us</a></li>
+    <li><a href="#trade" class="nav-cta">Start Trading</a></li>
+  </ul>
+</nav>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="hero-bg"></div>
+  <div class="hero-grid"></div>
+
+  <div class="hero-content">
+    <div class="hero-badge">
+      <div class="hero-badge-dot"></div>
+      <span>Live P2P Trading — Nigeria</span>
+    </div>
+
+    <h1 class="hero-title">
+      <span class="line1">Exchange</span>
+      <span class="line2">USDT ↔ Naira</span>
+      <span class="line3">Instantly.</span>
+    </h1>
+
+    <p class="hero-sub">
+      Fast, secure P2P crypto exchange. <strong>Buy or sell USDT</strong> at competitive rates with instant Naira payment via Paystack. Powered by Bybit P2P.
+    </p>
+
+    <div class="hero-actions">
+      <a href="#trade" class="btn-primary">Start Trading Now</a>
+      <a href="#how" class="btn-secondary">See how it works</a>
+    </div>
+  </div>
+
+  <div class="hero-right">
+    <div class="rate-card">
+      <div class="rate-card-header">
+        <span class="rate-card-title">Live Rates</span>
+        <div class="live-badge">
+          <div class="live-dot"></div>
+          <span>LIVE</span>
+        </div>
+      </div>
+
+      <div class="rate-row">
+        <div>
+          <div class="rate-label">Sell Rate (You Buy)</div>
+          <div class="rate-sub">USDT/NGN</div>
+        </div>
+        <div>
+          <div class="rate-value sell">₦1,395</div>
+          <div class="rate-sub">per USDT</div>
+        </div>
+      </div>
+
+      <div class="rate-row">
+        <div>
+          <div class="rate-label">Buy Rate (You Sell)</div>
+          <div class="rate-sub">USDT/NGN</div>
+        </div>
+        <div>
+          <div class="rate-value buy">₦1,320</div>
+          <div class="rate-sub">per USDT</div>
+        </div>
+      </div>
+
+      <div class="rate-row">
+        <div>
+          <div class="rate-label">Spread</div>
+          <div class="rate-sub">Our margin</div>
+        </div>
+        <div>
+          <div class="rate-value spread">₦75</div>
+          <div class="rate-sub">per USDT</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- TICKER -->
+<div class="ticker-wrap">
+  <div class="ticker">
+    <div class="ticker-item">⚡ <strong>Fast Settlement</strong> — Naira released within minutes</div>
+    <div class="ticker-item">🔒 <strong>Secure</strong> — Paystack verified payments</div>
+    <div class="ticker-item">📈 <strong>Best Rates</strong> — Competitive P2P pricing</div>
+    <div class="ticker-item">🇳🇬 <strong>Nigeria-based</strong> — Local support</div>
+    <div class="ticker-item">✅ <strong>Bybit Verified</strong> — General Advertiser status</div>
+    <div class="ticker-item">⚡ <strong>Fast Settlement</strong> — Naira released within minutes</div>
+    <div class="ticker-item">🔒 <strong>Secure</strong> — Paystack verified payments</div>
+    <div class="ticker-item">📈 <strong>Best Rates</strong> — Competitive P2P pricing</div>
+    <div class="ticker-item">🇳🇬 <strong>Nigeria-based</strong> — Local support</div>
+    <div class="ticker-item">✅ <strong>Bybit Verified</strong> — General Advertiser status</div>
+  </div>
+</div>
+
+<!-- STATS -->
+<div class="stats-bar">
+  <div class="stat-item">
+    <div class="stat-number"><span>₦</span>1,395</div>
+    <div class="stat-label">Current Sell Rate</div>
+  </div>
+  <div class="stat-item">
+    <div class="stat-number">24<span>/7</span></div>
+    <div class="stat-label">Trading Hours</div>
+  </div>
+  <div class="stat-item">
+    <div class="stat-number"><span>&lt;</span>10<span>min</span></div>
+    <div class="stat-label">Average Settlement</div>
+  </div>
+  <div class="stat-item">
+    <div class="stat-number">100<span>%</span></div>
+    <div class="stat-label">Paystack Verified</div>
+  </div>
+</div>
+
+<!-- HOW IT WORKS -->
+<section class="section" id="how">
+  <div class="section-tag">Process</div>
+  <h2 class="section-title reveal">How It Works</h2>
+  <p class="section-sub reveal">Three simple steps to exchange USDT and Naira safely and instantly.</p>
+
+  <div class="steps-grid reveal">
+    <div class="step-card">
+      <div class="step-number">01</div>
+      <div class="step-icon">📋</div>
+      <h3 class="step-title">Place Your Order</h3>
+      <p class="step-desc">Find our ad on Bybit P2P and place a buy or sell order for USDT. Select your amount — from as little as $3 up to $100.</p>
+    </div>
+    <div class="step-card">
+      <div class="step-number">02</div>
+      <div class="step-icon">💳</div>
+      <h3 class="step-title">Send Payment</h3>
+      <p class="step-desc">Transfer the exact Naira amount to our Paystack account. Your payment is instantly verified through our automated system — no manual confirmation needed.</p>
+    </div>
+    <div class="step-card">
+      <div class="step-number">03</div>
+      <div class="step-icon">⚡</div>
+      <h3 class="step-title">Receive Your Crypto</h3>
+      <p class="step-desc">Once payment is confirmed, your USDT is released immediately to your Bybit wallet. The whole process takes under 10 minutes.</p>
+    </div>
+  </div>
+</section>
+
+<!-- WHY FORTUNEPAY -->
+<section class="features-section" id="why">
+  <div class="section-tag">Why FortunePay</div>
+  <h2 class="section-title reveal">Built for<br>Nigerian Traders</h2>
+  <p class="section-sub reveal">We are not a bank. We are a fast, lean P2P exchange run by a real trader who understands the local market.</p>
+
+  <div class="features-grid reveal">
+    <div class="feature-card">
+      <span class="feature-icon">🔐</span>
+      <h3 class="feature-title">Payment Verified Before Release</h3>
+      <p class="feature-desc">We never release USDT on a screenshot. Every payment is verified directly through the Paystack API before crypto is released. Zero risk of screenshot fraud.</p>
+    </div>
+    <div class="feature-card">
+      <span class="feature-icon">⚡</span>
+      <h3 class="feature-title">Automated & Fast</h3>
+      <p class="feature-desc">Our system runs 24/7. Orders are responded to automatically, payments are checked in real-time, and USDT is released the moment your payment clears.</p>
+    </div>
+    <div class="feature-card">
+      <span class="feature-icon">📊</span>
+      <h3 class="feature-title">Competitive Live Rates</h3>
+      <p class="feature-desc">Our rates update automatically every 15 minutes to track the Bybit P2P market. You always get a fair, competitive rate — never a stale price.</p>
+    </div>
+    <div class="feature-card">
+      <span class="feature-icon">🇳🇬</span>
+      <h3 class="feature-title">Local Naira Payments</h3>
+      <p class="feature-desc">Pay with any Nigerian bank account through Paystack. No crypto knowledge needed to send us Naira — just a standard bank transfer or card payment.</p>
+    </div>
+  </div>
+</section>
+
+<!-- RATES -->
+<section class="rates-section" id="rates">
+  <div class="rates-header">
+    <div>
+      <div class="section-tag">Pricing</div>
+      <h2 class="section-title reveal">Transparent<br>Rate Structure</h2>
+    </div>
+    <p class="section-sub reveal" style="margin-bottom: 0">All ad sizes available on Bybit P2P. Pick the size that suits your trade. Rates update live every 15 minutes.</p>
+  </div>
+
+  <div class="rates-table reveal">
+    <div class="rates-thead">
+      <div class="rates-th">Ad Type</div>
+      <div class="rates-th">Sell Rate</div>
+      <div class="rates-th">Buy Rate</div>
+      <div class="rates-th">Spread</div>
+    </div>
+    <div class="rates-row">
+      <div>
+        <div class="rate-name">Micro Trade</div>
+        <div class="rate-range">$3 — $9</div>
+      </div>
+      <div class="rate-cell gold">₦1,395</div>
+      <div class="rate-cell blue">₦1,320</div>
+      <div class="rate-cell green">₦75</div>
+    </div>
+    <div class="rates-row">
+      <div>
+        <div class="rate-name">Standard Trade</div>
+        <div class="rate-range">$10 — $49</div>
+      </div>
+      <div class="rate-cell gold">₦1,395</div>
+      <div class="rate-cell blue">₦1,320</div>
+      <div class="rate-cell green">₦75</div>
+    </div>
+    <div class="rates-row">
+      <div>
+        <div class="rate-name">Large Trade</div>
+        <div class="rate-range">$50 — $100</div>
+      </div>
+      <div class="rate-cell gold">₦1,395</div>
+      <div class="rate-cell blue">₦1,320</div>
+      <div class="rate-cell green">₦75</div>
+    </div>
+  </div>
+</section>
+
+<!-- CTA -->
+<section class="cta-section" id="trade">
+  <div class="cta-inner">
+    <div class="section-tag" style="text-align:center">Get Started</div>
+    <h2 class="cta-title reveal">Ready to<br><span>trade smarter?</span></h2>
+    <p class="cta-sub reveal">Join hundreds of Nigerians buying and selling USDT safely through FortunePay on Bybit P2P.</p>
+    <div class="cta-buttons reveal">
+      <a href="https://www.bybit.com/fiat/trade/otc/" target="_blank" class="btn-primary">Trade on Bybit P2P</a>
+      <a href="https://wa.me/" class="btn-secondary">Contact on WhatsApp</a>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-logo">Fortune<span>Pay</span></div>
+  <div class="footer-text">
+    Operating via <a href="https://www.bybit.com/fiat/trade/otc/" target="_blank">Bybit P2P</a> · Payments by <a href="https://paystack.com" target="_blank">Paystack</a>
+  </div>
+  <div class="footer-links">
+    <a href="#how">How It Works</a>
+    <a href="#rates">Rates</a>
+    <a href="#why">Why Us</a>
+    <a href="#trade">Trade Now</a>
+  </div>
+</footer>
+
+<script>
+  // Scroll reveal
+  const reveals = document.querySelectorAll('.reveal');
+  const observer = new IntersectionObserver((entries) => {
+    entries.forEach((entry, i) => {
+      if (entry.isIntersecting) {
+        setTimeout(() => entry.target.classList.add('visible'), i * 80);
+        observer.unobserve(entry.target);
+      }
+    });
+  }, { threshold: 0.1 });
+  reveals.forEach(el => observer.observe(el));
+
+  // Nav background on scroll
+  const nav = document.querySelector('nav');
+  window.addEventListener('scroll', () => {
+    nav.style.background = window.scrollY > 60
+      ? 'rgba(10,10,10,0.97)'
+      : 'linear-gradient(to bottom, rgba(10,10,10,0.95), transparent)';
+  });
+
+  const navToggle = document.getElementById('navToggle');
+  const navLinks  = document.getElementById('navLinks');
+
+  // Toggle menu open/close
+  navToggle.addEventListener('click', () => {
+    navToggle.classList.toggle('open');
+    navLinks.classList.toggle('open');
+    document.body.style.overflow = navLinks.classList.contains('open') ? 'hidden' : '';
+  });
+
+  // Close menu when any nav link is clicked
+  navLinks.querySelectorAll('a').forEach(link => {
+    link.addEventListener('click', () => {
+      navToggle.classList.remove('open');
+      navLinks.classList.remove('open');
+      document.body.style.overflow = '';
+    });
+  });
+</script>
+</body>
+</html>
